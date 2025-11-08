@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JovemTechAtividade2", "JovemTechAtividade2\JovemTechAtividade2.csproj", "{66DA7592-9EF9-4A8F-AA5E-0028C4319666}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{66DA7592-9EF9-4A8F-AA5E-0028C4319666}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66DA7592-9EF9-4A8F-AA5E-0028C4319666}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66DA7592-9EF9-4A8F-AA5E-0028C4319666}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66DA7592-9EF9-4A8F-AA5E-0028C4319666}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65E3E3BA-3B1F-4DB7-87CA-FB59C4150115}
+	EndGlobalSection
+EndGlobal
